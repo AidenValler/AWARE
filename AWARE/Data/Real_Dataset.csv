@@ -1,0 +1,29 @@
+﻿Research User ID,Report ID,Title,Description,Category,Subcategory,State,City,Mohalla / Locality,Approximate Issue Age,Submission Date,Submission Time,resolved,resolved_days
+00003,1a277194-dabb-4f80-9fad-cf802af5f26a,There is not good road so there is a water logging,There is no road,infrastructure,Road Construction,Uttar Pradesh,Aligarh,Dodhpur,more_than_1_month,2026-08-03,18:51:16,no,-1
+00003,56755ede-a370-46b0-8dc2-a044b6b43cea,No road,No road,infrastructure,Road Construction,Uttar Pradesh,Aligarh,Jamalpur,1-4_weeks,2026-08-04,08:34:17,no,-1
+00000,d03e333e-909c-413a-864d-fb1cd289d778,Garbage,"There is garbage in my colony , causing healt hazards",cleanliness,Garbage,Uttar Pradesh,Aligarh,Civil Lines,more_than_1_month,2026-08-09,13:50:28,yes,6
+00005,8b802671-5c03-4858-8fa3-489b60124a68,Garbage issue,It smells bad and mosquitoes flies and causes diseases,cleanliness,Garbage,Uttar Pradesh,Aligarh,Dohorra,1-4_weeks,2026-08-10,18:57:26,no,-1
+00005,7605b38a-0d56-4fe6-9e29-367590843cf5,There is no proper road and causes vehicles to slip,Please fix this issue,infrastructure,Road Construction,Uttar Pradesh,Aligarh,Doharra,more_than_1_month,2026-08-10,19:00:27,no,-1
+00005,3882ea8d-5bc2-4a4a-a331-07960a894eae,Mudd,There is mud causes accidents,infrastructure,Road Construction,Uttar Pradesh,Aligarh,Jamalpur,1-4_weeks,2026-08-10,19:02:27,no,-1
+00000,ea5f5d8b-1634-4cfc-b0cf-3a100e301837,Roads,"Not proper roads , chances of accidents",infrastructure,Broken Road,Uttar Pradesh,Aligarh,Civil Lines,1-4_weeks,2026-08-10,21:12:12,no,-1
+00000,0bee9e91-1838-4e34-8553-994e517ba0e6,Garbage,There is garbage at road side causing health hazards,cleanliness,Garbage,Uttar Pradesh,Aligarh,Civil Lines,4-7_days,2026-08-10,21:13:30,yes,4
+00000,7d579422-383a-4b67-9dee-b188cf07aa0d,Potholes,The is potholes any one can fall here,infrastructure,Pothole,Uttar Pradesh,Aligarh,Civil Lines,1-4_weeks,2026-08-10,21:16:54,no,-1
+00000,3339f629-1fbe-4147-954c-ea2286c26267,Broken road,There is a broken road can cause brutal accidents,infrastructure,Broken Road,Uttar Pradesh,Aligarh,Jamalpur,more_than_1_month,2026-08-11,22:07:56,no,-1
+00000,f475adf0-be9e-498c-bf6d-8a7cf89c7bd1,Pothole,There is pothole in road,infrastructure,Pothole,Uttar Pradesh,Aligarh,Jamalpur,1-4_weeks,2026-08-11,22:11:05,no,-1
+00000,5abf3093-8b1f-4558-b00a-9ccc6bcdbc64,Garbage,Garbage overflowing,cleanliness,Overflowing Dustbin,Uttar Pradesh,Aligarh,Jamalpur,1-4_weeks,2026-08-11,22:14:11,no,-1
+00000,4f40a697-59fc-4908-8dc5-4be7efd63a39,Wate overflowing,Water overflowing from ditch,cleanliness,Sewage,Uttar Pradesh,Aligarh,Jamalpur,4-7_days,2026-08-11,22:17:51,no,-1
+00004,48764ea2-b1b8-4267-ac19-48231e76d699,It's bean leakage from whole a month,There was a leakage in the road,cleanliness,Dirty Road,Uttar Pradesh,Aligarh,Jamalpur,more_than_1_month,2026-08-20,21:24:26,no,-1
+00000,faa4d5df-56b8-4ffc-b50a-75c82a57e7f1,Dirty,"Garbage on ditch side , not cleaned",cleanliness,Sewage,Uttar Pradesh,Aligarh,Civil Lines,1-3_days,2026-09-20,18:42:21,yes,2
+00000,e64dce1c-0981-4d28-ab0d-8b60e1f18274,Electricity,There was no electricity,utilities,Power Outage,Uttar Pradesh,Aligarh,Civil Lines,today,2026-09-24,17:30:19,yes,1
+00007,d5f778c2-6b79-42f5-92b0-3c197cdde47e,Street light,Street light infrknt of railway stafion is not working IDK why maybe it is damaged or may be not opened,utilities,Street Light Issue,Uttar Pradesh,Aligarh,Quarsi,4-7_days,2026-09-25,19:24:16,no,-1
+00007,cd448c4e-9c60-4d31-b9bc-a3ac8826fbf9,Street Light,Street light is not wworing,utilities,Street Light Issue,Uttar Pradesh,Aligarh,Civil Lines,4-7_days,2026-09-25,19:27:15,no,-1
+00000,01f0b2b7-2ca2-4f74-8be3-4a578cff071a,Traffic light not  working,This is not working,safety,Traffic Signal Issue,Uttar Pradesh,Aligarh,Civil Lines,1-3_days,2026-11-01,16:51:44,no,-1
+00000,146143c6-747d-45bf-9265-8db3ca78b53c,Wired around pole,Loose wires on footpath near electric pole are dangerous.,utilities,Damaged Electric Pole,Uttar Pradesh,Aligarh,Police Lines,today,2026-11-01,16:57:01,no,-1
+00000,a70c6029-67f4-4514-b40a-da6017b2eb56,Broken pole,The electric pole is broken,utilities,Damaged Electric Pole,Uttar Pradesh,Aligarh,Police Lines,1-3_days,2026-11-01,16:58:38,yes,1
+00000,0f9252aa-a035-4256-801e-57de69236e81,Tree on the road,"Tree is fallen ,need to be removed",cleanliness,Garbage,Uttar Pradesh,Aligarh,Police Lines,1-3_days,2026-11-01,17:08:13,yes,1
+00008,b8783519-d15f-466c-a4c6-b07d6d2c4686,Traffic signal issue,Traffic signal is not working,safety,Traffic Signal Issue,Uttar Pradesh,Aligarh,Centre Point,1-3_days,2026-11-01,21:07:32,no,-1
+00008,d117f405-3013-42db-a541-aff95d130bf2,Footpath is blocked,There is rubble on the footpath,cleanliness,Garbage,Uttar Pradesh,Aligarh,Centre Point,4-7_days,2026-11-01,21:10:34,no,-1
+00000,e7b52807-5174-4245-83fe-26685f9705df,Street light issue,Street light is not working properly here,safety,Traffic Signal Issue,Uttar Pradesh,Aligarh,Dodhpur,4-7_days,2026-11-01,21:58:40,no,-1
+00008,ef3d9abe-3274-44ce-a11a-62175529cc49,Stray animals,There is stray animals can cause accidents,safety,Stray Animals,Uttar Pradesh,Aligarh,Doharra,1-4_weeks,2026-11-02,18:04:18,no,-1
+00008,29d70578-42dd-4808-af81-2faab4ecba42,Dirty water,There is dirty water here bcs of the basin,public_services,Drinking Water Facility,Uttar Pradesh,Aligarh,Doharra,1-4_weeks,2026-11-02,18:05:56,no,-1
+00008,bc6538bf-9de0-4be0-8b3a-a8bf147f4c25,Died dog here,"There is died dog ,can cause diseases",safety,Stray Animals,Uttar Pradesh,Aligarh,Doharra,1-3_days,2026-11-02,18:07:28,no,-1

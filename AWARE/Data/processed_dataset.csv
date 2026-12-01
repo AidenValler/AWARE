@@ -1,0 +1,301 @@
+category,subcategory,state,city,mohalla / locality,approximate issue age,target
+infrastructure,broken road,uttar pradesh,aligarh,dodhpur,30,1
+public_services,bus stop,uttar pradesh,aligarh,doharra,5,0
+infrastructure,broken road,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,open drain,uttar pradesh,aligarh,ramghat road,21,1
+infrastructure,open drain,uttar pradesh,aligarh,quarsi,21,1
+utilities,power outage,uttar pradesh,aligarh,amu campus,2,0
+safety,illegal parking,uttar pradesh,aligarh,jamalpur,21,1
+infrastructure,damaged footpath,uttar pradesh,aligarh,ramghat road,21,1
+cleanliness,open dumping,uttar pradesh,aligarh,jamalpur,21,1
+infrastructure,open drain,uttar pradesh,aligarh,dodhpur,30,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,doharra,5,0
+public_services,park maintenance,uttar pradesh,aligarh,shamshad market,30,1
+infrastructure,broken road,uttar pradesh,aligarh,shamshad market,21,1
+cleanliness,dirty road,uttar pradesh,aligarh,civil lines,0,0
+safety,illegal parking,uttar pradesh,aligarh,shamshad market,21,1
+infrastructure,damaged footpath,uttar pradesh,aligarh,quarsi,30,1
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,open drain,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,shamshad market,30,1
+cleanliness,dirty road,uttar pradesh,aligarh,sir syed nagar,2,0
+safety,broken safety barrier,uttar pradesh,aligarh,doharra,2,0
+utilities,water leakage,uttar pradesh,aligarh,shamshad market,21,1
+infrastructure,road construction,uttar pradesh,aligarh,dodhpur,30,1
+public_services,park maintenance,uttar pradesh,aligarh,doharra,30,1
+infrastructure,broken road,uttar pradesh,aligarh,delhi gate,30,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,plastic waste,uttar pradesh,aligarh,civil lines,0,0
+cleanliness,garbage,uttar pradesh,aligarh,delhi gate,2,0
+public_services,drinking water facility,uttar pradesh,aligarh,civil lines,21,0
+infrastructure,broken road,uttar pradesh,aligarh,dodhpur,30,1
+infrastructure,broken road,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,garbage,uttar pradesh,aligarh,sir syed nagar,2,0
+public_services,public toilet,uttar pradesh,aligarh,dodhpur,21,1
+public_services,government office,uttar pradesh,aligarh,upper kot,21,1
+infrastructure,broken divider,uttar pradesh,aligarh,upper kot,30,1
+utilities,power outage,uttar pradesh,aligarh,doharra,2,0
+utilities,water leakage,uttar pradesh,aligarh,doharra,21,1
+infrastructure,open drain,uttar pradesh,aligarh,jamalpur,30,1
+utilities,damaged electric pole,uttar pradesh,aligarh,sir syed nagar,0,0
+cleanliness,garbage,uttar pradesh,aligarh,ramghat road,5,0
+infrastructure,pothole,uttar pradesh,aligarh,ramghat road,21,1
+utilities,street light issue,uttar pradesh,aligarh,delhi gate,5,1
+infrastructure,road construction,uttar pradesh,aligarh,ramghat road,30,1
+safety,stray animals,uttar pradesh,aligarh,quarsi,30,1
+infrastructure,broken road,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,doharra,30,1
+infrastructure,broken road,uttar pradesh,aligarh,doharra,30,1
+infrastructure,road construction,uttar pradesh,aligarh,sir syed nagar,21,1
+public_services,park maintenance,uttar pradesh,aligarh,sir syed nagar,21,0
+infrastructure,broken road,uttar pradesh,aligarh,jamalpur,30,1
+public_services,bus stop,uttar pradesh,aligarh,ramghat road,2,0
+infrastructure,pothole,uttar pradesh,aligarh,doharra,30,1
+utilities,water leakage,uttar pradesh,aligarh,dodhpur,2,0
+infrastructure,road construction,uttar pradesh,aligarh,upper kot,30,1
+cleanliness,sewage,uttar pradesh,aligarh,civil lines,2,0
+infrastructure,road construction,uttar pradesh,aligarh,doharra,30,1
+safety,unsafe crossing,uttar pradesh,aligarh,shamshad market,21,1
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,garbage,uttar pradesh,aligarh,quarsi,5,0
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,open dumping,uttar pradesh,aligarh,jamalpur,21,1
+public_services,public toilet,uttar pradesh,aligarh,civil lines,21,1
+infrastructure,road construction,uttar pradesh,aligarh,jamalpur,30,1
+utilities,damaged electric pole,uttar pradesh,aligarh,quarsi,5,1
+utilities,street light issue,uttar pradesh,aligarh,centre point,5,0
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+infrastructure,road construction,uttar pradesh,aligarh,ramghat road,21,1
+cleanliness,garbage,uttar pradesh,aligarh,doharra,0,0
+cleanliness,dirty road,uttar pradesh,aligarh,jamalpur,0,0
+utilities,street light issue,uttar pradesh,aligarh,centre point,0,0
+utilities,power outage,uttar pradesh,aligarh,dodhpur,0,0
+public_services,park maintenance,uttar pradesh,aligarh,dodhpur,21,1
+utilities,damaged water pipeline,uttar pradesh,aligarh,dodhpur,21,1
+safety,broken safety barrier,uttar pradesh,aligarh,upper kot,21,1
+utilities,water leakage,uttar pradesh,aligarh,doharra,2,0
+cleanliness,dirty road,uttar pradesh,aligarh,jamalpur,21,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,jamalpur,0,0
+cleanliness,garbage,uttar pradesh,aligarh,shamshad market,5,1
+utilities,damaged electric pole,uttar pradesh,aligarh,centre point,0,0
+public_services,park maintenance,uttar pradesh,aligarh,dodhpur,30,1
+cleanliness,sewage,uttar pradesh,aligarh,dodhpur,5,0
+utilities,water leakage,uttar pradesh,aligarh,jamalpur,5,0
+safety,broken safety barrier,uttar pradesh,aligarh,civil lines,5,0
+safety,traffic signal issue,uttar pradesh,aligarh,sir syed nagar,5,0
+infrastructure,broken road,uttar pradesh,aligarh,upper kot,30,1
+utilities,damaged water pipeline,uttar pradesh,aligarh,shamshad market,30,1
+infrastructure,broken road,uttar pradesh,aligarh,shamshad market,30,1
+infrastructure,road construction,uttar pradesh,aligarh,shamshad market,30,1
+infrastructure,open drain,uttar pradesh,aligarh,dodhpur,30,1
+safety,illegal parking,uttar pradesh,aligarh,shamshad market,5,1
+infrastructure,broken divider,uttar pradesh,aligarh,ramghat road,21,1
+public_services,government office,uttar pradesh,aligarh,ramghat road,5,0
+cleanliness,plastic waste,uttar pradesh,aligarh,sir syed nagar,2,0
+safety,traffic signal issue,uttar pradesh,aligarh,civil lines,5,1
+utilities,damaged water pipeline,uttar pradesh,aligarh,sir syed nagar,30,1
+cleanliness,sewage,uttar pradesh,aligarh,sir syed nagar,5,0
+cleanliness,garbage,uttar pradesh,aligarh,doharra,5,0
+safety,stray animals,uttar pradesh,aligarh,civil lines,21,1
+public_services,government office,uttar pradesh,aligarh,dodhpur,21,1
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,5,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,dodhpur,2,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,quarsi,21,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,jamalpur,21,1
+cleanliness,garbage,uttar pradesh,aligarh,ramghat road,5,0
+public_services,government office,uttar pradesh,aligarh,ramghat road,21,1
+infrastructure,road construction,uttar pradesh,aligarh,civil lines,21,1
+utilities,power outage,uttar pradesh,aligarh,centre point,0,0
+utilities,damaged water pipeline,uttar pradesh,aligarh,doharra,5,0
+safety,stray animals,uttar pradesh,aligarh,upper kot,30,1
+utilities,damaged water pipeline,uttar pradesh,aligarh,jamalpur,21,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,doharra,2,0
+cleanliness,open dumping,uttar pradesh,aligarh,shamshad market,21,1
+safety,broken safety barrier,uttar pradesh,aligarh,shamshad market,2,0
+utilities,power outage,uttar pradesh,aligarh,doharra,2,1
+cleanliness,garbage,uttar pradesh,aligarh,jamalpur,0,0
+infrastructure,pothole,uttar pradesh,aligarh,civil lines,30,1
+infrastructure,broken road,uttar pradesh,aligarh,ramghat road,21,1
+infrastructure,road construction,uttar pradesh,aligarh,dodhpur,30,1
+utilities,street light issue,uttar pradesh,aligarh,centre point,5,0
+public_services,bus stop,uttar pradesh,aligarh,sir syed nagar,2,0
+utilities,street light issue,uttar pradesh,aligarh,amu campus,5,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,upper kot,21,0
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,garbage,uttar pradesh,aligarh,jamalpur,30,1
+public_services,public toilet,uttar pradesh,aligarh,doharra,30,1
+infrastructure,pothole,uttar pradesh,aligarh,sir syed nagar,21,1
+cleanliness,open dumping,uttar pradesh,aligarh,doharra,0,0
+public_services,park maintenance,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,ramghat road,30,1
+utilities,power outage,uttar pradesh,aligarh,ramghat road,2,0
+infrastructure,broken road,uttar pradesh,aligarh,sir syed nagar,21,1
+infrastructure,damaged footpath,uttar pradesh,aligarh,civil lines,30,1
+infrastructure,open drain,uttar pradesh,aligarh,jamalpur,30,1
+public_services,park maintenance,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,dodhpur,30,1
+infrastructure,road construction,uttar pradesh,aligarh,dodhpur,30,1
+infrastructure,broken divider,uttar pradesh,aligarh,dodhpur,30,1
+utilities,power outage,uttar pradesh,aligarh,civil lines,2,0
+infrastructure,broken divider,uttar pradesh,aligarh,amu campus,21,0
+cleanliness,dirty road,uttar pradesh,aligarh,doharra,5,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,dodhpur,0,0
+infrastructure,broken road,uttar pradesh,aligarh,jamalpur,30,1
+public_services,park maintenance,uttar pradesh,aligarh,doharra,30,1
+cleanliness,sewage,uttar pradesh,aligarh,ramghat road,0,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,doharra,5,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,quarsi,2,0
+utilities,street light issue,uttar pradesh,aligarh,doharra,0,0
+cleanliness,garbage,uttar pradesh,aligarh,shamshad market,0,0
+infrastructure,broken road,uttar pradesh,aligarh,sir syed nagar,30,1
+infrastructure,pothole,uttar pradesh,aligarh,doharra,30,1
+public_services,park maintenance,uttar pradesh,aligarh,jamalpur,30,1
+utilities,power outage,uttar pradesh,aligarh,ramghat road,2,0
+utilities,power outage,uttar pradesh,aligarh,civil lines,2,0
+public_services,park maintenance,uttar pradesh,aligarh,amu campus,21,0
+public_services,public toilet,uttar pradesh,aligarh,sir syed nagar,21,0
+infrastructure,road construction,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,open dumping,uttar pradesh,aligarh,dodhpur,5,1
+infrastructure,pothole,uttar pradesh,aligarh,quarsi,21,1
+public_services,public toilet,uttar pradesh,aligarh,dodhpur,21,1
+safety,traffic signal issue,uttar pradesh,aligarh,jamalpur,5,1
+infrastructure,damaged footpath,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,dirty road,uttar pradesh,aligarh,doharra,21,0
+utilities,water leakage,uttar pradesh,aligarh,jamalpur,5,0
+safety,stray animals,uttar pradesh,aligarh,doharra,30,1
+utilities,power outage,uttar pradesh,aligarh,ramghat road,2,0
+utilities,street light issue,uttar pradesh,aligarh,shamshad market,5,0
+infrastructure,road construction,uttar pradesh,aligarh,doharra,30,1
+utilities,power outage,uttar pradesh,aligarh,civil lines,0,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,civil lines,5,0
+cleanliness,open dumping,uttar pradesh,aligarh,dodhpur,0,0
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,doharra,2,0
+utilities,water leakage,uttar pradesh,aligarh,doharra,21,1
+safety,illegal parking,uttar pradesh,aligarh,doharra,5,0
+infrastructure,broken bridge,uttar pradesh,aligarh,civil lines,30,1
+utilities,street light issue,uttar pradesh,aligarh,civil lines,0,0
+utilities,street light issue,uttar pradesh,aligarh,doharra,5,1
+public_services,bus stop,uttar pradesh,aligarh,quarsi,5,1
+utilities,street light issue,uttar pradesh,aligarh,doharra,5,0
+public_services,bus stop,uttar pradesh,aligarh,ramghat road,5,0
+infrastructure,open drain,uttar pradesh,aligarh,quarsi,21,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,jamalpur,2,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,civil lines,2,0
+safety,stray animals,uttar pradesh,aligarh,jamalpur,21,1
+public_services,public toilet,uttar pradesh,aligarh,jamalpur,2,0
+cleanliness,open dumping,uttar pradesh,aligarh,doharra,0,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,civil lines,30,1
+infrastructure,pothole,uttar pradesh,aligarh,doharra,21,0
+cleanliness,garbage,uttar pradesh,aligarh,sir syed nagar,5,0
+cleanliness,dirty road,uttar pradesh,aligarh,dodhpur,5,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,jamalpur,30,1
+utilities,water leakage,uttar pradesh,aligarh,civil lines,21,1
+cleanliness,plastic waste,uttar pradesh,aligarh,dodhpur,2,0
+infrastructure,broken divider,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,sewage,uttar pradesh,aligarh,sir syed nagar,0,0
+infrastructure,pothole,uttar pradesh,aligarh,shamshad market,30,1
+infrastructure,broken road,uttar pradesh,aligarh,ramghat road,30,1
+infrastructure,broken road,uttar pradesh,aligarh,ramghat road,30,1
+infrastructure,broken road,uttar pradesh,aligarh,sir syed nagar,21,1
+cleanliness,sewage,uttar pradesh,aligarh,doharra,5,0
+cleanliness,sewage,uttar pradesh,aligarh,dodhpur,5,1
+utilities,power outage,uttar pradesh,aligarh,sir syed nagar,0,0
+cleanliness,plastic waste,uttar pradesh,aligarh,doharra,0,0
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,open dumping,uttar pradesh,aligarh,jamalpur,21,1
+infrastructure,road construction,uttar pradesh,aligarh,civil lines,21,1
+utilities,street light issue,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,sewage,uttar pradesh,aligarh,jamalpur,30,1
+public_services,public toilet,uttar pradesh,aligarh,shamshad market,30,1
+safety,broken safety barrier,uttar pradesh,aligarh,amu campus,2,0
+cleanliness,sewage,uttar pradesh,aligarh,doharra,0,0
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,0,0
+cleanliness,sewage,uttar pradesh,aligarh,jamalpur,21,1
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+utilities,street light issue,uttar pradesh,aligarh,jamalpur,5,1
+infrastructure,pothole,uttar pradesh,aligarh,quarsi,30,1
+public_services,public toilet,uttar pradesh,aligarh,dodhpur,21,1
+utilities,water leakage,uttar pradesh,aligarh,jamalpur,21,1
+safety,broken safety barrier,uttar pradesh,aligarh,amu campus,5,0
+utilities,street light issue,uttar pradesh,aligarh,centre point,2,0
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,dodhpur,2,0
+utilities,street light issue,uttar pradesh,aligarh,jamalpur,21,0
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+utilities,street light issue,uttar pradesh,aligarh,doharra,5,0
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,0,0
+infrastructure,road construction,uttar pradesh,aligarh,upper kot,21,1
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+cleanliness,garbage,uttar pradesh,aligarh,jamalpur,0,0
+public_services,public toilet,uttar pradesh,aligarh,quarsi,5,0
+infrastructure,open drain,uttar pradesh,aligarh,doharra,30,1
+infrastructure,road construction,uttar pradesh,aligarh,quarsi,30,1
+utilities,power outage,uttar pradesh,aligarh,sir syed nagar,0,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,doharra,30,1
+infrastructure,broken bridge,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,dirty road,uttar pradesh,aligarh,shamshad market,2,0
+utilities,street light issue,uttar pradesh,aligarh,dodhpur,5,1
+utilities,street light issue,uttar pradesh,aligarh,quarsi,2,0
+cleanliness,sewage,uttar pradesh,aligarh,jamalpur,30,1
+cleanliness,plastic waste,uttar pradesh,aligarh,shamshad market,0,0
+utilities,water leakage,uttar pradesh,aligarh,quarsi,21,1
+infrastructure,pothole,uttar pradesh,aligarh,doharra,30,1
+infrastructure,open drain,uttar pradesh,aligarh,civil lines,21,0
+infrastructure,broken road,uttar pradesh,aligarh,sir syed nagar,21,1
+infrastructure,broken divider,uttar pradesh,aligarh,dodhpur,30,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,sir syed nagar,21,0
+public_services,bus stop,uttar pradesh,aligarh,centre point,5,0
+public_services,public toilet,uttar pradesh,aligarh,jamalpur,21,1
+cleanliness,garbage,uttar pradesh,aligarh,jamalpur,30,1
+safety,traffic signal issue,uttar pradesh,aligarh,doharra,5,0
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,quarsi,30,1
+infrastructure,road construction,uttar pradesh,aligarh,doharra,30,1
+cleanliness,garbage,uttar pradesh,aligarh,shamshad market,2,0
+cleanliness,garbage,uttar pradesh,aligarh,begpur,0,0
+safety,stray animals,uttar pradesh,aligarh,ramghat road,30,1
+cleanliness,sewage,uttar pradesh,aligarh,jamalpur,2,0
+public_services,bus stop,uttar pradesh,aligarh,ramghat road,5,0
+infrastructure,damaged footpath,uttar pradesh,aligarh,jamalpur,30,1
+utilities,damaged electric pole,uttar pradesh,aligarh,jamalpur,2,1
+infrastructure,road construction,uttar pradesh,aligarh,dodhpur,30,1
+cleanliness,garbage,uttar pradesh,aligarh,amu campus,5,0
+infrastructure,open drain,uttar pradesh,aligarh,sir syed nagar,30,1
+cleanliness,sewage,uttar pradesh,aligarh,shamshad market,21,1
+infrastructure,broken bridge,uttar pradesh,aligarh,quarsi,30,1
+cleanliness,plastic waste,uttar pradesh,aligarh,dodhpur,21,0
+safety,broken safety barrier,uttar pradesh,aligarh,civil lines,2,0
+public_services,drinking water facility,uttar pradesh,aligarh,upper kot,5,1
+infrastructure,broken divider,uttar pradesh,aligarh,dodhpur,30,1
+utilities,water leakage,uttar pradesh,aligarh,sir syed nagar,0,0
+cleanliness,sewage,uttar pradesh,aligarh,shamshad market,5,0
+utilities,water leakage,uttar pradesh,aligarh,civil lines,2,0
+infrastructure,road construction,uttar pradesh,aligarh,civil lines,30,1
+utilities,street light issue,uttar pradesh,aligarh,centre point,5,0
+public_services,public toilet,uttar pradesh,aligarh,dodhpur,2,0
+public_services,public toilet,uttar pradesh,aligarh,doharra,21,1
+utilities,power outage,uttar pradesh,aligarh,dodhpur,2,0
+utilities,damaged electric pole,uttar pradesh,aligarh,doharra,2,0
+utilities,damaged water pipeline,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,pothole,uttar pradesh,aligarh,begpur,21,1
+utilities,damaged electric pole,uttar pradesh,aligarh,civil lines,0,0
+cleanliness,dirty road,uttar pradesh,aligarh,shamshad market,21,1
+cleanliness,dirty road,uttar pradesh,aligarh,doharra,5,0
+safety,broken safety barrier,uttar pradesh,aligarh,dodhpur,5,0
+cleanliness,open dumping,uttar pradesh,aligarh,dodhpur,2,0
+infrastructure,pothole,uttar pradesh,aligarh,jamalpur,30,1
+infrastructure,broken road,uttar pradesh,aligarh,upper kot,21,1
+infrastructure,broken divider,uttar pradesh,aligarh,amu campus,21,0
+infrastructure,open drain,uttar pradesh,aligarh,sir syed nagar,21,1
+cleanliness,garbage,uttar pradesh,aligarh,dodhpur,2,0
+safety,unsafe crossing,uttar pradesh,aligarh,ramghat road,21,1
+infrastructure,damaged footpath,uttar pradesh,aligarh,shamshad market,30,1
+utilities,damaged water pipeline,uttar pradesh,aligarh,sir syed nagar,30,1
+public_services,park maintenance,uttar pradesh,aligarh,dodhpur,30,1
+utilities,damaged electric pole,uttar pradesh,aligarh,doharra,5,0
+infrastructure,broken road,uttar pradesh,aligarh,civil lines,30,1
+infrastructure,broken road,uttar pradesh,aligarh,ramghat road,30,1
+utilities,water leakage,uttar pradesh,aligarh,dodhpur,2,0
+utilities,damaged water pipeline,uttar pradesh,aligarh,ramghat road,21,1
+cleanliness,overflowing dustbin,uttar pradesh,aligarh,quarsi,2,0
